@@ -7,17 +7,7 @@ namespace Classmates.Models
     {
         // Primary key for database 
         public int Id { get; set; }
-        
      
-        
-        
-        
-        
-        
-        
-        
-        
-        
         
             /* 4. Data Annotations
        These are attributes above the properties that add 

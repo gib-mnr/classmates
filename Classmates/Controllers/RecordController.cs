@@ -10,3 +10,19 @@ public class RecordController : Controller
         return View();
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

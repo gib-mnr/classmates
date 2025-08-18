@@ -28,3 +28,4 @@
 /Users/amitkumarjoshi/RiderProjects/Classmates/Classmates/obj/Debug/net8.0/Classmates.pdb
 /Users/amitkumarjoshi/RiderProjects/Classmates/Classmates/obj/Debug/net8.0/Classmates.genruntimeconfig.cache
 /Users/amitkumarjoshi/RiderProjects/Classmates/Classmates/obj/Debug/net8.0/ref/Classmates.dll
+/Users/amitkumarjoshi/RiderProjects/Classmates/Classmates/obj/Debug/net8.0/Classmates.sourcelink.json

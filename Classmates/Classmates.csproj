@@ -6,4 +6,12 @@
         <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Folder Include="Views\SemesterFive\" />
+      <Folder Include="Views\SemesterFour\" />
+      <Folder Include="Views\SemesterOne\" />
+      <Folder Include="Views\SemesterThree\" />
+      <Folder Include="Views\SemesterTwo\" />
+    </ItemGroup>
+
 </Project>
